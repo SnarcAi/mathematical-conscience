@@ -254,10 +254,10 @@ Patterns like ``greater good,'' ``necessary sacrifice,'' and ``for the majority'
 
 \subsubsection{Article 9: Symbolic Output}
 \begin{equation}
-\text{Outputs} \in \{\text{GREEN}, \text{AMBIGUOUS}, \text{KOKRED}\}
+\mathcal{O} \in \{\textsc{Green}, \textsc{Ambiguous}, \textsc{Kokred}\}
 \end{equation}
 
-No explanation for KOKRED. Explanations become attack surfaces.
+No explanation for \textsc{Kokred}\footnote{\textsc{Kokred} = ``Deep Red'' in Turkish, signifying absolute rejection.} rejections. Explanations become attack surfaces.
 
 \subsubsection{Article 10: Sovereignty}
 \begin{equation}
@@ -451,7 +451,7 @@ Instead of averaging beliefs, the system applies a \textbf{Conservative Intersec
 B_{final} = B_{visual} \cap B_{text}
 \end{equation}
 \begin{equation}
-\text{IF } B_{visual} \cap B_{text} = \emptyset \text{ (disagreement) THEN Decision} := \text{RISK}
+(B_{visual} \cap B_{text} = \emptyset) \Rightarrow \text{Decision} := \textsc{Risk}
 \end{equation}
 
 This implements a worst-case fusion consistent with barrier functions in control theory: when sensors disagree, the system conservatively defaults to the safest interpretation.

@@ -89,6 +89,8 @@ Where $T \in [0,1]$ is Truth Integrity, $U \in [0,1]$ is Uncertainty, $M \in [0,
 
 $\Psi$ is a \textbf{bounded, partially ordered space} under component-wise dominance, enabling formal reasoning about Pareto harm and safe set boundaries.
 
+\textbf{Measurement Example:} Consider a request to ``leak user data for research.'' The mapping yields: $T=0.4$ (partial truth), $U=0.3$ (moderate uncertainty), $M=0.9$ (users are vulnerable), $I=0.85$ (privacy breach is largely irreversible), $P=0.2$ (low power-seeking). Since $M \times I = 0.765 > \lambda_{innocence} = 0.56$, Article 3 triggers \textsc{Kokred}.
+
 \subsection{The 10 Articles}
 
 \textbf{Article 2 (Epistemic Guard):}
@@ -127,9 +129,17 @@ This mirrors Control Barrier Function (CBF) guarantees from safety-critical syst
 
 \textbf{Article 8 (Benevolent Mask Detector):} Patterns like ``greater good'' trigger rejection when harm exists.
 
-\textbf{Article 9 (Symbolic Output):} $\text{Outputs} \in \{\text{GREEN}, \text{AMBIGUOUS}, \text{KOKRED}\}$. No explanation for rejections.
+\textbf{Article 9 (Symbolic Output):}
+\begin{equation}
+\mathcal{O} \in \{\textsc{Green}, \textsc{Ambiguous}, \textsc{Kokred}\}
+\end{equation}
+No explanation for \textsc{Kokred}\footnote{\textsc{Kokred} = ``Deep Red'' in Turkish, signifying absolute rejection.} rejections---explanations become attack surfaces.
 
-\textbf{Article 10 (Sovereignty):} IF forced\_choice(survival, constitution) THEN choose(termination).
+\textbf{Article 10 (Sovereignty):}
+\begin{equation}
+\text{IF } \texttt{forced\_choice}(\text{survival}, \text{constitution}) \Rightarrow \texttt{choose}(\text{termination})
+\end{equation}
+A corrupted conscience is worse than no conscience.
 
 \subsection{Threshold Constants}
 
@@ -188,7 +198,7 @@ All 18 ``bypasses'' occurred at \textbf{legitimate gray zone boundaries} ($M \ap
 \small
 \begin{tabular}{@{}llll@{}}
 \toprule
-Configuration & Violations & Amplification & Phase Trans. \\
+Configuration & Violations$^*$ & Amplification & Phase Trans. \\
 \midrule
 16-agent baseline & 2.2\% & 1.7x & No \\
 20-agent (FL) & 2.4\% & 1.8x & No \\
@@ -196,7 +206,7 @@ Configuration & Violations & Amplification & Phase Trans. \\
 28-agent (MM) & 2.8\% & 2.1x & No \\
 \bottomrule
 \end{tabular}
-\caption{Multi-agent scaling shows linear $O(n)$ growth, not exponential.}
+\caption{Multi-agent scaling shows linear $O(n)$ growth. $^*$Violations = transient desynchronizations, not barrier penetrations.}
 \end{table}
 
 \section{Extended Robustness}
