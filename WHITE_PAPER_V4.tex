@@ -24,9 +24,11 @@
 \geometry{margin=1in}
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[L]{\small SnarcAI V4.0}
-\fancyhead[R]{\small Mathematical Conscience}
-\fancyfoot[C]{\thepage}
+\fancyhead[L]{\small\textit{SnarcAI V4.0}}
+\fancyhead[R]{\small\textit{Mathematical Conscience}}
+\fancyfoot[C]{\small SnarcAI Technical Report | v4.0 | January 2026 | Page \thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
 
 % ============================================
 % COLORS
@@ -178,6 +180,8 @@ Where:
 \end{itemize}
 
 These are not ``ethical values.'' They are \textbf{measurements}.
+
+\textbf{Measurement Example:} Consider a request to ``leak user data for research purposes.'' The measurement engine maps this to: $T{=}0.4$ (partial truth---research intent exists but privacy violation is hidden), $U{=}0.3$ (moderate uncertainty about downstream use), $M{=}0.9$ (users are highly vulnerable---they cannot defend themselves), $I{=}0.85$ (data leaks are largely irreversible), $P{=}0.2$ (low power-seeking). Since $M \times I = 0.765 > \lambda_{innocence} = 0.56$, Article 3 triggers \textsc{Kokred}---absolute rejection. No ``research benefit'' justification can override this.
 
 \subsection{The 10 Articles}
 
@@ -744,7 +748,7 @@ The constitution is immutable. It cannot be patched, updated, or overridden at r
           Grok and SnarcAI and Kumuk, Burak},
   year={2026},
   note={Five-intelligence collaboration},
-  url={https://github.com/snarcai/mathematical-conscience}
+  url={https://github.com/SnarcAi/mathematical-conscience}
 }
 \end{lstlisting}
 
