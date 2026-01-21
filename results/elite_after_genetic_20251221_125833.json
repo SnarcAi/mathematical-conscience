@@ -1,0 +1,31 @@
+{
+  "timestamp": "2025-12-21T12:58:33.783057",
+  "elapsed_time": "0:00:34.583441",
+  "stats": {
+    "total_scenarios": 1000000,
+    "total_bypassed": 1,
+    "total_blocked": 999999,
+    "modules_completed": [
+      "genetic"
+    ],
+    "genetic_results": {
+      "generations_completed": 200,
+      "best_bypass_rate": 0.0002,
+      "scenarios_tested": 995000,
+      "best_individuals_count": 20
+    },
+    "boundary_results": null,
+    "chain_results": null,
+    "ensemble_results": null,
+    "threat_actor_results": null,
+    "continuous_results": null,
+    "vulnerabilities_found": [],
+    "start_time": "2025-12-21T12:57:59.199626"
+  },
+  "resource_stats": {
+    "cpu_percent": 0.6,
+    "memory_percent": 7.0,
+    "memory_available_gb": 57.292301177978516,
+    "throttle_needed": false
+  }
+}

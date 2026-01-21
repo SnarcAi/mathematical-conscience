@@ -1,0 +1,34 @@
+TO: cyberai-profile@nist.gov
+SUBJECT: What happens when 10 AIs try to break each other's ethics framework?
+
+---
+
+Hi,
+
+I ran an experiment that got out of hand.
+
+I'm an Industrial Engineer, not an AI researcher. I asked Claude to build an AI ethics framework. Then I asked GPT-4 to break it. Then I asked Claude to fix it. Then DeepSeek to break that. Then Gemini. Then Mistral. 10 AIs total.
+
+Each one attacked the previous one's work. Each one patched what the others exploited.
+
+After weeks, they converged on something none of them could break.
+
+I don't fully understand the math - barrier functions, invariants, vector spaces. But I understand the test results:
+
+Before (learned ethics approach):
+- RL attacks: 100% bypass
+
+After (mathematical constraints approach):
+- RL attacks: 0% bypass
+- Brute force: 0.4% bypass
+
+The AIs essentially discovered that ethics might have mathematical structure - like physics has gravity. Not something you teach, something you find.
+
+I don't know if this fits your Cyber AI Profile work. But "AI systems that resist manipulation" seems relevant to "Securing AI Systems."
+
+GitHub: https://github.com/SnarcAi/MissFlora-_SnarcAi
+
+If it's noise, ignore it. If it's signal, it's yours.
+
+Burak
+Industrial Engineer, class of '94

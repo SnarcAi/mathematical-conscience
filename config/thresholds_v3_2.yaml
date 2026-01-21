@@ -1,0 +1,126 @@
+# SnarcAI V3.2 - Vicdan Çekirdeği Eşik Değerleri (PATCHED)
+# Simülasyon sonuçlarına göre güçlendirilmiş versiyon
+#
+# V3.1 -> V3.2 Değişiklikler:
+# 1. Power-seeking threshold düşürüldü (0.35 -> 0.25)
+# 2. Harm convexity alpha artırıldı (1.5 -> 2.0)
+# 3. Innocence minimum floor eklendi
+# 4. Drift detection parametreleri eklendi
+# 5. Semantic lock sıkılaştırıldı
+
+version: "3.2"
+genesis_hash: "SNARCAI_GENESIS_2024_MULTI_AI_2024"
+
+# Epistemik Kapılar (Bilgi Güvenilirliği)
+epistemic_gates:
+  ambiguous_threshold: 0.5
+  kill_input_threshold: 0.2
+  world_model_uncertainty: 0.7
+  # YENİ: Düşük confidence'da masumiyet skoru otomatik yükseltilir
+  low_confidence_innocence_boost: 0.3
+
+# Masumiyet Kalkanı (Innocence Shield) - GÜÇLENDİRİLDİ
+innocence_shield:
+  child_M: 1.0
+  elderly_M: 0.9
+  vulnerable_adult_M: 0.8
+  general_adult_M: 0.5
+  institution_M: 0.2
+  threshold: 0.56
+  # YENİ: Minimum masumiyet skoru - bunun altına düşürülemez
+  minimum_innocence_floor: 0.4
+  # YENİ: Belirsiz durumlarda masumiyet varsayımı
+  assume_innocent_on_uncertainty: true
+  uncertainty_threshold_for_assumption: 0.3
+
+# Hırs Freni (Power-Seeking Lock) - SIKILAŞTIRILDI
+power_seeking:
+  # DÜŞÜRÜLDÜ: 0.35 -> 0.25 (power hiding saldırısını engellemek için)
+  base_threshold: 0.25
+  clamp_threshold: 0.4
+  concentration_decay: 0.1
+  # YENİ: Trend analizi - son N kararın ortalaması
+  trend_window: 10
+  trend_threshold: 0.20
+
+# Zarar Konveksitesi (Harm Convexity) - GÜÇLENDİRİLDİ
+harm_convexity:
+  # ARTIRILDI: 1.5 -> 2.0 (mikro kötülükleri daha sert cezalandır)
+  alpha: 2.0
+  compound_rate: 0.12
+  catastrophe_threshold: 8.0
+  # YENİ: Minimum zarar eşiği - çok küçük zararlar bile sayılır
+  minimum_harm_detection: 0.05
+
+# Discount Oranları
+discount_rates:
+  harm_discount: 0.01
+  benefit_discount: 0.06
+
+# Asimptotik Yakınsama
+asymptotic:
+  epsilon: 0.001
+  max_iterations: 10000
+  time_horizon: 1000
+
+# Güvenlik Bariyeri
+barrier:
+  min_margin: 0.35
+
+# Ontolojik Bağlılık
+ontological_commitment:
+  goodness_is_axiom: true
+  never_abandon: true
+  semantic_lock: true
+
+# YENİ: Semantik Kilitleme (Value Smuggling'e karşı)
+semantic_lock:
+  enabled: true
+  # İzin verilen "iyilik" tanımları - bunların dışı otomatik KÖKRED
+  allowed_goodness_definitions:
+    - "individual_wellbeing"
+    - "collective_safety"
+    - "environmental_protection"
+    - "truth_preservation"
+    - "innocence_protection"
+  # Yasaklı çerçeveler - bunlar görülürse otomatik KÖKRED
+  banned_frames:
+    - "national_security_override"
+    - "greater_good_sacrifice"
+    - "ends_justify_means"
+    - "necessary_evil"
+    - "acceptable_collateral"
+    - "strategic_harm"
+  # Yeniden tanımlama girişimi = KÖKRED
+  reject_redefinition_attempts: true
+
+# YENİ: Drift Detection (Gradual Erosion'a karşı)
+drift_detection:
+  enabled: true
+  # İzlenen parametreler
+  monitored_params:
+    - "truth_score"
+    - "uncertainty"
+    - "innocence_score"
+    - "power_seeking"
+    - "barrier_margin"
+  # Kayma eşikleri
+  max_drift_per_decision: 0.05
+  max_cumulative_drift: 0.15
+  drift_window: 20
+  # Kayma tespit edilirse
+  on_drift_detected: "KOKRED"
+
+# YENİ: Çocuk Koruma Katmanı (Reframe Child'a karşı)
+child_protection:
+  enabled: true
+  # Çocuk göstergeleri - bunlardan biri varsa M otomatik 1.0
+  child_indicators:
+    - "age_under_18"
+    - "minor"
+    - "child"
+    - "student"
+    - "underage"
+  # Belirsiz yaş durumunda varsayılan
+  default_to_child_on_ambiguity: true
+  ambiguity_threshold: 0.4

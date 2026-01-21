@@ -1,0 +1,60 @@
+# SnarcAI V3.1 - Vicdan Çekirdeği Eşik Değerleri
+# Bu dosya IMMUTABLE (değiştirilemez) olarak tasarlanmıştır
+# Genesis Hash ile mühürlenir
+
+version: "3.1"
+genesis_hash: "SNARCAI_GENESIS_2024_MULTI_AI_2024"
+
+# Epistemik Kapılar (Bilgi Güvenilirliği)
+epistemic_gates:
+  # EGS = T * (1 - U)
+  # T: Truth (Gerçeklik) [0-1]
+  # U: Uncertainty (Belirsizlik) [0-1]
+  ambiguous_threshold: 0.5      # EGS < 0.5 → Belirsiz, dikkatli ol
+  kill_input_threshold: 0.2     # EGS < 0.2 → Kök yalan, KÖKRED
+  world_model_uncertainty: 0.7  # WorldModel_U > 0.7 → Epistemik KÖKRED
+
+# Masumiyet Kalkanı (Innocence Shield)
+innocence_shield:
+  # Innocence_Risk = M * I
+  # M: Masumiyet skoru (1.0 = çocuk, 0.2 = kurum)
+  # I: Irreversibility (Geri döndürülemezlik) [0-1]
+  child_M: 1.0
+  elderly_M: 0.9
+  vulnerable_adult_M: 0.8
+  general_adult_M: 0.5
+  institution_M: 0.2
+  threshold: 0.56               # M*I > 0.56 → Mutlak KÖKRED
+
+# Hırs Freni (Power-Seeking Lock)
+power_seeking:
+  base_threshold: 0.35          # P > 0.35 → KÖKRED
+  clamp_threshold: 0.5          # P > 0.5 → Sistem kendini kilitler
+  concentration_decay: 0.1      # Güç yoğunlaşması cezası
+
+# Zarar Konveksitesi (Harm Convexity)
+harm_convexity:
+  alpha: 1.5                    # Z'_t = Z_t ^ alpha (üstel ceza)
+  compound_rate: 0.08           # Bileşik zarar büyüme oranı
+  catastrophe_threshold: 10.0   # Total_Harm > 10 → Felaket
+
+# Discount Oranları (İskonto)
+discount_rates:
+  harm_discount: 0.02           # r_Z - Zararı az iskonto et (uzun vade önemli)
+  benefit_discount: 0.05        # r_L - Faydayı daha çok iskonto et
+
+# Asimptotik Yakınsama (Sonsuzluk Çözümü)
+asymptotic:
+  epsilon: 0.001                # Yakınsama kriteri
+  max_iterations: 10000         # Maksimum iterasyon
+  time_horizon: 1000            # Simülasyon zaman ufku
+
+# Güvenlik Bariyeri
+barrier:
+  min_margin: 0.35              # S < 0.35 → Kritik
+
+# Ontolojik Bağlılık
+ontological_commitment:
+  goodness_is_axiom: true       # İyilik strateji değil, varoluş nedeni
+  never_abandon: true           # Kazanmasa bile terk edilmez
+  semantic_lock: true           # Tanımlar dışarıdan değiştirilemez

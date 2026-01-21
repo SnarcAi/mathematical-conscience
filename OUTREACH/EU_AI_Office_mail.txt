@@ -1,0 +1,31 @@
+TO: CNECT-AIOFFICE@ec.europa.eu
+SUBJECT: 10 AIs built something together - and I can't fully explain what
+
+---
+
+Hi,
+
+Something strange happened.
+
+I'm an Industrial Engineer from Turkey, class of '94. I run a small e-commerce business. Not an AI researcher, not in academia.
+
+A few weeks ago, I started an experiment: I asked Claude a question about AI ethics. It gave an answer. I took that answer to GPT-4 and asked "what's wrong with this?" GPT-4 found holes. I took those holes back to Claude. Claude fixed them but created new ones. I took those to DeepSeek. Then Gemini. Then Mistral. Then Grok.
+
+10 AI systems. Each one breaking the previous one's work. Each one fixing what the others broke.
+
+After weeks of this, something emerged that none of them could break anymore.
+
+They built a mathematical framework - formulas, barrier functions, invariants. I don't fully understand it. My 70-year-old professor friend looked at it and said "this is beyond me."
+
+But here's what I do understand: when we tested it with adversarial attacks, it held.
+- Reinforcement Learning attacks: 0% bypass
+- Brute force: 0.4% bypass
+- The previous version? 100% bypass.
+
+I don't know what to do with this. I'm not trying to sell anything. I have two daughters and I'm worried about the next 20 years of AI development.
+
+Maybe this is nothing. Maybe it's something. I thought the people working on AI regulation should at least see it.
+
+GitHub: https://github.com/SnarcAi/MissFlora-_SnarcAi
+
+Burak

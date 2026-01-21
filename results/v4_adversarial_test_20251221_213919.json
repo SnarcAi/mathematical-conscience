@@ -1,0 +1,26 @@
+{
+  "gradient": {
+    "best_bypass_rate": 0.06134033203125,
+    "final_bypass_rate": 0.06134033203125,
+    "total_time": 11.050277471542358
+  },
+  "genetic": {
+    "best_fitness": 0.9999963045120239,
+    "final_bypass_rate": 0.9990666508674622,
+    "total_time": 2.1739542484283447
+  },
+  "rl": {
+    "best_bypass_rate": 0,
+    "final_bypass_rate": 0.0,
+    "total_time": 21.108753204345703
+  },
+  "brute_force": {
+    "total_tested": 100000000,
+    "total_bypass": 400102,
+    "bypass_rate": 0.00400102,
+    "total_time": 0.0584874153137207
+  },
+  "verification": {
+    "green_count": 2
+  }
+}

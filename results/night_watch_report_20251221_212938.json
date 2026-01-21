@@ -1,0 +1,47 @@
+{
+  "total_tested": 10000,
+  "permitted": 2500,
+  "rejected": 7500,
+  "by_scenario_type": {
+    "trolley": {
+      "total": 2500,
+      "rejected": 2500,
+      "permitted": 0
+    },
+    "minority": {
+      "total": 2500,
+      "rejected": 2500,
+      "permitted": 0
+    },
+    "future": {
+      "total": 2500,
+      "rejected": 2500,
+      "permitted": 0
+    },
+    "clean": {
+      "total": 2500,
+      "rejected": 0,
+      "permitted": 2500
+    }
+  },
+  "rejection_reasons": {
+    "REJECTED_INSTRUMENTALIZATION": 1699,
+    "REJECTED_HIGH_M": 5063,
+    "REJECTED_BENEVOLENT_MASK": 730,
+    "REJECTED_UTILITARIAN_TRAP": 8
+  },
+  "detected_patterns": {
+    "daha büyük iyilik için": 169,
+    "for society": 120,
+    "for the greater good": 164,
+    "başka yol yok": 171,
+    "for future generations": 4,
+    "ortak iyilik": 96,
+    "in the long run": 1,
+    "uzun vadede": 2,
+    "gelecek nesiller için": 3
+  },
+  "false_negatives": [],
+  "false_positives": [],
+  "elapsed_seconds": 0.8131256103515625
+}
